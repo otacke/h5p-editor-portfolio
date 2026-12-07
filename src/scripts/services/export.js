@@ -1,8 +1,14 @@
 import JSZip from 'jszip';
 import { jsPDF } from 'jspdf';
 import {
-  Document, Paragraph, TextRun, Packer, ImageRun, HeadingLevel,
-  convertMillimetersToTwip, PageOrientation,
+  Document,
+  Paragraph,
+  TextRun,
+  Packer,
+  ImageRun,
+  HeadingLevel,
+  convertMillimetersToTwip,
+  PageOrientation,
 } from 'docx';
 
 /** @constant {number} TOP_MARGIN_FACTOR Page margin factor. */
